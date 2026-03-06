@@ -1,0 +1,226 @@
+.right {
+  height: 78vh;
+  width: 65%;
+  background-color: #1f1f1f;
+  margin-right: 10px;
+  margin-left: 10px;
+  
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+
+  /* Firefox scrollbar */
+  scrollbar-width: thin;
+  scrollbar-color: #333 #111;
+}
+
+/* WebKit scrollbar (Chrome, Edge, Safari) */
+.right::-webkit-scrollbar {
+  height: 10px;
+}
+.right::-webkit-scrollbar-track {
+  background: #111;
+}
+.right::-webkit-scrollbar-thumb {
+  background-color: #333;
+  border-radius: 10px;
+  border: 2px solid #111;
+}
+
+.right h2{
+    color: white;
+    margin: 20px 0px 0px 20px;
+}
+
+.posters {
+  margin: auto;
+  width: 90%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 10px;
+  /* make horizontal flex row with scrolling */
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+
+  /* Firefox scrollbar */
+  scrollbar-width: thin;
+  scrollbar-color: #333 #111;
+}
+
+/* WebKit scrollbar (Chrome, Edge, Safari) */
+.posters::-webkit-scrollbar {
+  height: 10px;
+}
+.posters::-webkit-scrollbar-track {
+  background: #111;
+}
+.posters::-webkit-scrollbar-thumb {
+  background-color: #333;
+  border-radius: 10px;
+  border: 2px solid #111;
+}
+
+.poster {
+  height: 200px;
+  width: 150px; /* width of each poster */
+  flex: 0 0 auto;
+  cursor: pointer; /*prevent shrinking so posters stay their width */
+}
+
+#f-p-1 ,#s-p-6 ,#t-p-3 ,#f-p-6 ,#s-p-1 ,#t-p-10{
+  background-image: url("images/poster.jpg"); /* Replace with your image path */
+  background-size: cover; /* or 'contain', 'auto', or specific dimensions */
+  background-repeat: no-repeat; /* or 'repeat', 'repeat-x', 'repeat-y' */
+  background-position: center;/* Fallback color */
+}
+
+#f-p-2 ,#s-p-7 ,#t-p-4, #f-p-7 ,#s-p-2 ,#t-p-9{
+  background-image: url("images/poster2.jpg"); /* Replace with your image path */
+  background-size: cover; /* or 'contain', 'auto', or specific dimensions */
+  background-repeat: no-repeat; /* or 'repeat', 'repeat-x', 'repeat-y' */
+  background-position: center;/* Fallback color */
+}
+#f-p-3 ,#s-p-8 ,#t-p-5 ,#f-p-8 ,#s-p-3 ,#t-p-9{
+  background-image: url("images/poster3.jpg"); /* Replace with your image path */
+  background-size: cover; /* or 'contain', 'auto', or specific dimensions */
+  background-repeat: no-repeat; /* or 'repeat', 'repeat-x', 'repeat-y' */
+  background-position: center;/* Fallback color */
+}
+
+#f-p-4 ,#s-p-9 ,#t-p-6 ,#f-p-9 ,#s-p-4 ,#t-p-1{
+  background-image: url("images/poster4.jpg"); /* Replace with your image path */
+  background-size: cover; /* or 'contain', 'auto', or specific dimensions */
+  background-repeat: no-repeat; /* or 'repeat', 'repeat-x', 'repeat-y' */
+  background-position: center;/* Fallback color */
+}
+
+#f-p-5 ,#s-p-10 ,#t-p-7 ,#f-p-10 ,#s-p-5 ,#t-p-2{
+  background-image: url("images/poster5.jpg"); /* Replace with your image path */
+  background-size: cover; /* or 'contain', 'auto', or specific dimensions */
+  background-repeat: no-repeat; /* or 'repeat', 'repeat-x', 'repeat-y' */
+  background-position: center;/* Fallback color */
+}
+
+.right-footer{
+    height:60%;
+    background-color: black;
+}
+
+.right-footer-in{
+    height: 60%;
+    width: 95%;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    gap: 60px;
+}
+.right-footer-in li{
+    list-style-type: none;
+    margin: 10px;
+    color: white;
+}
+
+.sepraterline{
+    margin-top: 20px;
+    margin-left: 5%;
+    width: 90%;
+    border: 1px solid grey;
+}
+.footermark{
+    padding-left: 20px;
+    padding-top: 20px;
+    color: white;
+}
+
+.playbar{
+  position: absolute;
+  bottom: 65.1px;
+  right: 10px;
+  z-index: -1;
+  height: 40px;
+  width: 804px;
+  background-color:white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.songslist{
+  position: absolute;
+  bottom: 105px;
+  right: 10px;
+  z-index: -1;
+  height: 72%;
+  width: 804px;
+  background-color:#1f1f1f;
+  color: white;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+
+  /* Firefox scrollbar */
+  scrollbar-width: thin;
+  scrollbar-color: #333 #111;
+}
+
+/* WebKit scrollbar (Chrome, Edge, Safari) */
+.songslist::-webkit-scrollbar {
+  height: 10px;
+}
+.songslist::-webkit-scrollbar-track {
+  background: #111;
+}
+.songslist::-webkit-scrollbar-thumb {
+  background-color: #333;
+  border-radius: 10px;
+  border: 2px solid #111;
+}
+
+
+.songslist ul li{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+  list-style-type: none;
+  margin-left: 20px;
+}
+
+.cross{
+  display: flex;
+  justify-content: end;
+  margin-right: 10px;
+}
+
+.playbar-n-i-t{
+  padding: 1px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.seekbar{
+  width: 100%;
+  border: 2px solid black;
+}
+
+.circle{
+  position: relative;
+  bottom: 7px;
+  left: 0%;
+  height: 5px;
+  width: 5px;
+  border: 2px solid red;
+  border-radius: 20px;
+}
+
+.p-s{
+  display: flex;
+  justify-content: center;
+  width: 150px;
+}

@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    display: flex;
+    height: 10vh;
+}
+.nav1{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    width: 50%;
+    margin-left: 2%;
+}
+.nav2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 50%;
+    margin-right: 2%;
+}
+.logo{
+    height: 35px;
+    filter: invert(1);
+    
+}
+
+.homebtn{
+    height:45px;
+    width: 45px;
+    border-radius: 30px;
+    background-color:#1f1f1f;
+    outline: none;
+    border: none;
+}
+.homebtn > img{
+    height: 28px;
+    filter:invert(0.5);
+}
+.homebtn img:hover{
+    filter: invert(1);
+    cursor: pointer;
+}
+.searchbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #1f1f1f;
+    height:8vh;
+    border-radius: 30px;
+}
+.searchbar:hover{
+    border: 2px solid white;
+}
+
+.searchicon{
+    height: 28px;
+    margin-left: 10px;
+    filter: invert(0.5);
+
+}
+
+.searchicon:hover{
+    filter: invert(1);
+    cursor: pointer;
+}
+
+.searchbar input{
+    width:25vw;
+    color: white;
+    background-color:#1f1f1f;
+    outline: none;
+    border: none;
+}
+
+.line{
+    height:30px;
+    border: 1px solid grey;
+}
+
+.browserbtn{
+    margin-right: 10px;
+    background-color: #1f1f1f;
+    outline: none;
+    border: none;
+}
+
+.browsericon{
+    height:28px;
+    filter: invert(0.5);
+}
+
+.browsericon:hover{
+    filter: invert(1);
+    cursor: pointer;
+}
+
+.links{
+    text-decoration: none;
+    color: grey;
+}
+
+.links:hover{
+    color: white;
+    cursor: pointer;
+}
+
+.downloadapp{
+    display: flex;
+    gap:10px;
+    align-items: center;
+    background-color: black;
+    border: none;
+    outline: none;
+    color: grey;
+}
+
+.downloadapp:hover{
+    color: white;
+    cursor: pointer;
+}
+
+.downloadicon{
+    height:20px;
+    filter: invert(0.5);
+}
+.signup{
+    background-color: black;
+    color: grey;
+    border: none;
+    outline: none;
+}
+
+.signup:hover{
+    color: white;
+    cursor: pointer;
+}
+
+.login{
+    height:45px;
+    width: 100px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+}
+
+.login:hover{
+    cursor: pointer;
+}

@@ -1,0 +1,117 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:80vh;
+    width:35%;
+    color:white;
+}
+.left-in{
+    width:98%;
+    height: 98%;
+    background-color:#1f1f1f;
+}
+.sec1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height:13%;
+    margin: 1%;
+}
+.sec1 button{
+    color: white;
+    background-color: #1f1f1f;
+    height:40px;
+    width: 40px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+
+}
+.sec1 button:hover{
+    cursor: pointer;
+    background-color: black;
+}
+.sec1 p{
+    font-size: 30px;
+}
+
+.sec2{
+    height:44%;
+    margin: 1%;
+    overflow: auto;
+}
+.sec2::-webkit-scrollbar {
+    display: none;
+}
+
+.sec3{
+    height:39%;
+    margin: 1%;
+}
+.card{
+    position: relative;
+    margin: 10px;
+    height: 80%;
+    width: 95%;
+    background-color:#2c2b2b;
+    border-radius: 10px;
+}
+
+
+#p1{
+    padding: 10px;
+}
+#p2{
+    padding: 10px;
+}
+.card button{
+    height: 40px;
+    width: 120px;
+    border-radius: 20px;
+    position:absolute;
+    bottom: 20px;
+    left: 20px;
+    border: none;
+    outline: none;
+}
+
+.card button:hover{
+    height: 45px;
+    width: 130px;
+    cursor: pointer;
+}
+.sec3 div{
+    margin: 20px;
+}
+
+.sec3 div span{
+    margin: 10px;
+    color: grey;
+    font-size: 12px;
+}
+.sec3 a{
+    margin: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+.sec3 button{
+    height: 35px;
+    width: 100px;
+    border-radius: 20px;
+    border: 2px solid white;
+    background-color: black;
+    color: white;
+}
+.sec3 button:hover{
+    cursor:pointer;
+    height: 40px;
+    width: 110px;
+
+}

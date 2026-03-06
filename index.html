@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify-Listen unlimited music</title>
+    <link rel="stylesheet" href="header.css" />
+    <link rel="stylesheet" href="asideleft.css">
+    <link rel="stylesheet" href="asideright.css">
+    <link rel="stylesheet" href="footer.css">
+  </head>
+  <body>
+    <header>
+      <nav class="nav1">
+        <div>
+          <img class="logo" src="images/logo.svg" alt="logo">
+        </div>
+        <div>
+          <button class="homebtn"><img src="images\home.svg" alt="home"></button>
+        </div>
+        <div class="searchbar">
+            <img class="searchicon" src="images\searchicon.svg" alt="">
+            <input type="text" placeholder="What do tou want to play ?">
+            <span class="line"></span>
+            <a href=""><button class="browserbtn" ><img class="browsericon" src="images\browser.svg" alt=""></button></a>
+        </div>
+      </nav>
+      <nav class="nav2">
+        <a class="links" href="https://www.spotify.com/in-en/premium/" target="_blank">Premium</a>
+        <a class="links" href="https://support.spotify.com/in-en/" target="_blank">Support</a>
+        <a class="links" href="https://www.spotify.com/in-en/download/windows/" target="_blank">Download</a>
+        <span class="line"></span>
+        <button class="downloadapp"><img class="downloadicon" src="images\download.svg" alt="">Install App</button>
+        <a href="https://www.spotify.com/in-en/signup?forward_url=https%3A%2F%2Fopen.spotify.com%2F" target="_blank"><button class="signup">Sign Up</button></a>
+        <a href="https://accounts.spotify.com/en-GB/v2/login?continue=https%3A%2F%2Fopen.spotify.com%2F" target="_blank"><Button class="login">log In</Button></a>
+
+      </nav>
+    </header>
+    <main>
+        <section class="left">
+          <div class="left-in">
+            <section class="sec1">
+              <h3>Your Library</h3>
+              <button><p>+</p></button>
+            </section>
+            <section class="sec2">
+              <div class="card">
+                  <p id="p1">Create Your First Playlist</p>
+                  <p id="p2" style="font-size: 14px; font-weight: 300;">It's Easy we will help you</p>
+                  <button>Create Playlist </button>
+              </div>
+              <div class="card">
+                  <p id="p1">Let's Find some podcast to Follow</p>
+                  <p id="p2" style="font-size: 14px; font-weight: 300;">We'll keep you updated on new episode</p>
+                  <button>Browse Podcast</button>
+              </div>
+            </section>
+            <section class="sec3">
+              <div>
+                <span>legal</span><span>safety & privacy center</span><span>privacy policy</span>
+              </div>
+              <div><span>cookies</span><span>About Ads</span><span>Accesibility</span></div>
+              <a href="">Cookies</a>
+              <div><button>English</button></div>
+            </section>
+
+          </div>
+        </section>
+        <section class="right">
+          <div class="songslist">
+            <div class="cross">
+              <button class="crossbtn">X</button>
+            </div>
+            <ul>
+            </ul>
+          </div>
+          <div class="playbar">
+            <div class="playbar-n-i-t">
+              <div class="p-s p-s-name">song name</div>
+              <div class="p-s" id="prevbtn"><img src="images\previous.svg" alt="">
+              <img id="playbtn" src="images\play.svg" alt="">
+              <img id="nextbtn" src="images\next.svg" alt=""></div>
+              <div class="p-s"><span id="current-time">0:00</span> / <span id="duration-time">0:00</span></div>
+            </div>
+            <div class="seekbar">
+            </div>
+            <div class="circle"></div>
+          </div>
+          <h2>Trending Songs</h2>
+          <div class="posters">
+            <div class="poster " id="f-p-1"></div>
+            <div class="poster " id="f-p-2"></div>
+            <div class="poster " id="f-p-3"></div>
+            <div class="poster " id="f-p-4"></div>
+            <div class="poster " id="f-p-5"></div>
+            <div class="poster " id="f-p-6"></div>
+            <div class="poster " id="f-p-7"></div>
+            <div class="poster " id="f-p-8"></div>
+            <div class="poster " id="f-p-9"></div>
+            <div class="poster " id="f-p-10"></div>
+          </div>
+          <h2>Popular Artist</h2>
+          <div class="posters">
+            <div class="poster " id="s-p-1"></div>
+            <div class="poster " id="s-p-2"></div>
+            <div class="poster " id="s-p-3"></div>
+            <div class="poster " id="s-p-4"></div>
+            <div class="poster " id="s-p-5"></div>
+            <div class="poster " id="s-p-6"></div>
+            <div class="poster " id="s-p-7"></div>
+            <div class="poster " id="s-p-8"></div>
+            <div class="poster " id="s-p-9"></div>
+            <div class="poster " id="s-p-10"></div>
+          </div>
+          <h2>Popular Albums</h2>
+          <div class="posters">
+            <div class="poster " id="t-p-1"></div>
+            <div class="poster " id="t-p-2"></div>
+            <div class="poster " id="t-p-3"></div>
+            <div class="poster " id="t-p-4"></div>
+            <div class="poster " id="t-p-5"></div>
+            <div class="poster " id="t-p-6"></div>
+            <div class="poster " id="t-p-7"></div>
+            <div class="poster " id="t-p-8"></div>
+            <div class="poster " id="t-p-9"></div>
+            <div class="poster " id="t-p-10"></div>
+          </div>
+          <div class="right-footer">
+            <div class="right-footer-in">
+              <ul>
+              <li><b>Company</b></li>
+              <li>about</li>
+              <li>Job</li>
+              <li>record</li>
+            </ul>
+            <ul>
+              <li>Communities</li>
+              <li>Artist</li>
+              <li>Devlopers</li>
+              <li>Vendors</li>
+              <li>Advertising</li>
+              <li>Investots</li>
+            </ul>
+            <ul>
+              <li>Communities</li>
+              <li>Artist</li>
+              <li>Devlopers</li>
+              <li>Vendors</li>
+              <li>Advertising</li>
+              <li>Investots</li>
+            </ul>
+            <ul>
+              <li>Communities</li>
+              <li>Artist</li>
+              <li>Devlopers</li>
+              <li>Vendors</li>
+              <li>Advertising</li>
+              <li>Investots</li>
+            </ul>
+            </div>
+            <div class="sepraterline">
+            </div>
+            <p class="footermark"> @ 2025 Spotify AB</p>
+          </div>
+        </section>
+    </main>
+    <footer>
+      <div>
+        <p>Preview of Spotify</p>
+        <p>Sign up to get unlimited songs and podcast with occasional ads.No credit card needed</p>
+      </div>
+      <a href="https://www.spotify.com/in-en/signup?forward_url=https%3A%2F%2Fopen.spotify.com%2Fsearch" target="_blank"><button class="footerbtn">Sign Up For Free</button></a>
+    </footer>
+    <script src="script.js"></script>
+    
+  </body>
+</html>
+y
